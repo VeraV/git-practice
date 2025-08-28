@@ -1,0 +1,3 @@
+Name: Vera
+Age: 35
+Favorite Color: Blue
